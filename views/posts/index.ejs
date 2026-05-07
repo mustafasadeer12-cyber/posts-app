@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title>All Posts</title></head>
+<body>
+    <h1>All Posts</h1>
+    <ul>
+       <% for(let post of posts) { %>
+
+        <li> <%= post.title %> - <%= post.body %> </li>
+        <a href="/posts/<%= post.id %>"> Details </a>
+      <% }  %>
+       </ul>
+
+       <a href="/posts/new">New Post</a>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
